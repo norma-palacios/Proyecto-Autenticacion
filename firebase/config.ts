@@ -8,13 +8,19 @@ import { getAuth } from 'firebase/auth';
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyAjsei_9l6ayJll1EhsRCLUq7WHpWitJwI",
-  authDomain: "autentificacion-proyecto-9b9ce.firebaseapp.com",
-  projectId: "autentificacion-proyecto-9b9ce",
-  storageBucket: "autentificacion-proyecto-9b9ce.firebasestorage.app",
-  messagingSenderId: "399048156319",
-  appId: "1:399048156319:web:0c935d7117ee96af816eaa",
-  measurementId: "G-V2G3G84RC2"
+  apiKey: "AIzaSyCHzYYM13YS9iUXX_BQB0jLMUN7ZhI-dns",
+  authDomain: "auth-app-7eddb.firebaseapp.com",
+  projectId: "auth-app-7eddb",
+  storageBucket: "auth-app-7eddb.appspot.com",
+  messagingSenderId: "85563240051",
+  appId: "1:85563240051:web:095f2633cfc80be79d0406"
+};
+
+// ID  desde Google Cloud
+export const googleOAuthConfig = {
+  expoClientId: '1078020319353-852faaiklk3mhhd5n9guopv7er6cge9c.apps.googleusercontent.com',
+  iosClientId: '1078020319353-t0blnuhmj7s2hv3k7b7djpe8mhb69on5.apps.googleusercontent.com',
+  webClientId: '1078020319353-852faaiklk3mhhd5n9guopv7er6cge9c.apps.googleusercontent.com',
 };
 
 // Initialize Firebase
